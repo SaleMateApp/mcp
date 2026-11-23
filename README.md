@@ -38,7 +38,7 @@ Setup guide with screenshots and prices: **[salemate.app/mcp](https://salemate.a
 
 | You want | What SaleMate does |
 | --- | --- |
-| A video from a product photo or an idea | Ten video models, including Vanta, Wan 3.0, Seedance 2.0, Veo 3.1 and Omni Flash. Your assistant explains the options that fit your budget and asks which one you want. |
+| A video from a product photo or an idea | Eleven video models, including Vanta, Rivo, Wan 3.0, Seedance 2.0, Veo 3.1 and Omni Flash. Your assistant explains the options that fit your budget and asks which one you want. |
 | A UGC ad or product ad | Agent Styles turn one product photo into a finished ad: UGC Products, Fashion, Perfumes and Beauty Ads, Sparrow and Default. You approve the image before the video is made. |
 | Product photos and carousels | Shoppable Photos makes single images, TikTok carousels, lifestyle ads and comparisons from your product shots. Images also come from GPT Image 2, Seedream 5 or Nano Banana Pro. |
 | Scripts and hooks | Ad scripts, viral-style UGC scripts, hooks, and image and video prompts, in your language. |
@@ -148,12 +148,12 @@ Checking prices, models, jobs and your library is free. Only the creation tools 
 | `get_account` | Your balance, plan and connection limits | No |
 | `list_models` | Available models and workflows, prices and a recommendation for your use case | No |
 | `estimate_cost` | The exact price for a request before anything is made | No |
-| `approve_spend` | Lets you approve a run above your limit | No |
+| `approve_spend` | Supports signed quotes from older chats | No |
 | `create_upload` | Upload a product photo, video or audio file to use as a reference | No |
 | `list_assets`, `get_asset` | Browse and open your SaleMate library | No |
 | `delete_asset` | Permanently delete an item, only when you ask | No |
 | `generate_image` | Images with GPT Image 2, Seedream 5 or Nano Banana Pro | Yes |
-| `generate_video` | Videos with any of the ten video models below | Yes |
+| `generate_video` | Videos with any of the eleven video models below | Yes |
 | `write_text` | Scripts, viral-style UGC scripts, hooks and prompts, and scripts from a viral video | Yes |
 | `generate_voiceover` | Voice-overs in Gemini and Voxtral voices | Yes |
 | `run_style` | Agent Styles product ads (UGC Products, Fashion, Perfumes and Beauty Ads, Sparrow, Default) | Yes |
@@ -170,6 +170,7 @@ Checking prices, models, jobs and your library is free. Only the creation tools 
 | Model | Durations and limits |
 | --- | --- |
 | Vanta | 5 to 15 seconds, up to 3 reference images, 2 credits per second |
+| Rivo | 2 to 10 seconds at 720p with sound, up to 9 reference images, 2 credits per second |
 | Wan 3.0 | 2 to 30 seconds or automatic, 480p, 720p or 1080p |
 | HappyHorse | 5, 10 or 15 seconds, 720p or 1080p, text, one frame or up to 9 reference images |
 | Nova | 6 or 10 seconds at 720p from one image |
@@ -200,7 +201,7 @@ Your assistant tells you the exact price with `estimate_cost` before anything is
 
 - **You sign in on SaleMate.** You choose whether the app may only read your balance, jobs and library, or may also create media with your credits.
 - **A price ceiling on every run.** Each paid request carries a `max_credits` limit, so a run never costs more than the price you were shown.
-- **Bigger runs need your OK.** Anything over **100 credits** waits for your approval. After **300 credits in 24 hours** without your confirmation, SaleMate asks again.
+- **You grant spending permission when you connect.** If you allow media creation, the app can spend your available credits without asking again. You can set a daily credit cap in Connections.
 - **No double charges.** The same request sent twice within ten minutes reuses the first run.
 - **One Vanta video at a time** per person over MCP, so a looping agent can't queue up a stack of paid videos.
 - **Disconnect any time** from **Profile > Connections** on [salemate.app](https://salemate.app/). Signing out of the website keeps your apps connected; **Sign out everywhere** ends them too.
@@ -224,7 +225,7 @@ Your assistant tells you the exact price with `estimate_cost` before anything is
 | --- | --- |
 | `product-photo-to-ad-video` | Turn a product photo into an ad video, from model choice to the saved link |
 | `video-model-choice` | Compare video models for your goal, budget and inputs, then let you choose |
-| `estimate-then-approve` | Quote first, set a credit ceiling and get approval for bigger runs |
+| `estimate-then-approve` | Estimate the exact request and set its credit ceiling |
 | `checking-jobs` | Wait for results properly and never pay twice to check status |
 | `getting-files-in` | Upload or reuse product photos, videos and audio |
 | `agent-styles` | Run Agent Styles and handle the image approval step |
@@ -249,7 +250,7 @@ The Model Context Protocol is an open standard that lets AI assistants use outsi
 No. It uses the credits on your SaleMate plan at website prices. Looking up prices, models, jobs and your library is free.
 
 **Can my assistant spend my credits without asking?**
-Only if you let it create media, and only within limits: every run has a price ceiling, anything over 100 credits needs your approval, and SaleMate asks again after 300 credits in 24 hours.
+Yes, if you allow it to create media when you connect. Each request has a credit ceiling, and you can set a daily cap or disconnect the app in Profile under Connections.
 
 **Do I need an API key?**
 No. You sign in with your SaleMate account in the browser. To build your own app on SaleMate, use the [SaleMate API](https://salemate.app/api-docs/) instead.
@@ -280,4 +281,4 @@ No. SaleMate AI makes AI videos and ads and is not affiliated with Salesmate CRM
 - Privacy: [salemate.app/privacy-policy](https://salemate.app/privacy-policy/) · Terms: [salemate.app/terms-of-service](https://salemate.app/terms-of-service/)
 - TikTok: [@salemate.app](https://www.tiktok.com/@salemate.app) · Instagram: [@salemate.app](https://www.instagram.com/salemate.app)
 
-Plugin version **1.0.1**. Released under the [MIT License](LICENSE). The server itself is a hosted SaleMate service and its use is covered by the [SaleMate terms](https://salemate.app/terms-of-service/).
+Plugin version **1.0.2**. Released under the [MIT License](LICENSE). The server itself is a hosted SaleMate service and its use is covered by the [SaleMate terms](https://salemate.app/terms-of-service/).
