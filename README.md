@@ -40,11 +40,12 @@ Setup guide with screenshots and prices: **[salemate.app/mcp](https://salemate.a
 | --- | --- |
 | A video from a product photo or an idea | Eleven video models, including Vanta, Rivo, Wan 3.0, Seedance 2.0, Veo 3.1 and Omni Flash. Your assistant explains the options that fit your budget and asks which one you want. |
 | A UGC ad or product ad | Agent Styles turn one product photo into a finished ad: UGC Products, Fashion, Perfumes and Beauty Ads, Sparrow and Default. You approve the image before the video is made. |
-| Product photos and carousels | Shoppable Photos makes single images, TikTok carousels, lifestyle ads and comparisons from your product shots. Images also come from GPT Image 2, Seedream 5 or Nano Banana Pro. |
+| Product photos and carousels | Shoppable Photos makes a product photo in a style you pick (single image, carousel cover, lifestyle ad or comparison). Carousel makes four photos that tell one story about your product, with words for each, from a screenshot of your listing. Images also come from GPT Image 2, Seedream 5 or Nano Banana Pro. |
 | Scripts and hooks | Ad scripts, viral-style UGC scripts, hooks, and image and video prompts, in your language. |
 | Voice-overs | Natural voice-overs in Gemini and Voxtral voices. |
 | Mini dramas | Write a series, plan an episode scene by scene, make every take and export one MP4. |
 | Motion transfer | Vibe Shift moves a character image to the motion in a video. |
+| Videos ready to post | Reframe any of your videos for TikTok, Reels, Shorts, Instagram or YouTube, trim it, mute it and add up to three text labels (emoji and Urdu work), for 1 credit. |
 | Your library | List, open and, when you ask, delete what you have made. |
 
 Everything your assistant makes is saved to your [SaleMate](https://salemate.app/) library too.
@@ -157,9 +158,11 @@ Checking prices, models, jobs and your library is free. Only the creation tools 
 | `write_text` | Scripts, viral-style UGC scripts, hooks and prompts, and scripts from a viral video | Yes |
 | `generate_voiceover` | Voice-overs in Gemini and Voxtral voices | Yes |
 | `run_style` | Agent Styles product ads (UGC Products, Fashion, Perfumes and Beauty Ads, Sparrow, Default) | Yes |
-| `shoppable_photos` | Product photo sets: single image, TikTok carousel, lifestyle ad, comparison | Yes |
+| `shoppable_photos` | One product photo per run: single image, carousel cover, lifestyle ad, comparison | Yes |
+| `shoppable_carousel` | A four-photo carousel that tells one story, with words for each photo and progress while it is made | Yes |
 | `vibe_shift` | Motion transfer from a video to a character image | Yes |
 | `mini_dramas` | Series, episodes, scene plans, takes and MP4 export (writing and exports are free) | Takes only |
+| `finish_video` | Reframe (9:16, 1:1, 4:5, 16:9), trim, mute and add text labels to one of your videos; saves a new video | Yes, 1 credit |
 | `get_job`, `wait_for_job`, `list_jobs` | Check progress and get the saved result | No |
 | `cancel_job` | Cancel a job that hasn't started, where the model allows it | No |
 
@@ -190,7 +193,8 @@ SaleMate MCP uses the credits on your [SaleMate plan](https://salemate.app/prici
 | --- | --- |
 | Vanta video | 2 per second (10 for 5 seconds, 30 for 15 seconds) |
 | GPT Image 2 image | 10 |
-| Shoppable Photos set | 20 |
+| Shoppable Photos photo | 20 |
+| Carousel (four photos) | 20 on Rivo Image, 80 on GPT Image 2 or Seedream 5.5 |
 | Viral-style UGC script | 15 |
 
 Your assistant tells you the exact price with `estimate_cost` before anything is made.
@@ -212,7 +216,7 @@ Your assistant tells you the exact price with `estimate_cost` before anything is
 
 - "Turn this product photo into a 10-second vertical video ad with Vanta, and keep it under 25 credits."
 - "Write three TikTok hooks for my bamboo toothbrush, then make a voice-over for the best one."
-- "Make a Shoppable Photos carousel from these four product shots, in 4:5."
+- "Make a carousel from this listing screenshot with Rivo Image, and tell me how it is going."
 - "Show me video options for an 8-second product ad under 30 credits. Don't make anything yet."
 - "Start a mini drama about a café owner who finds an unsigned letter, and plan the first episode."
 - "What did I make this week? Show my last five videos and their links."
@@ -229,7 +233,7 @@ Your assistant tells you the exact price with `estimate_cost` before anything is
 | `checking-jobs` | Wait for results properly and never pay twice to check status |
 | `getting-files-in` | Upload or reuse product photos, videos and audio |
 | `agent-styles` | Run Agent Styles and handle the image approval step |
-| `shoppable-photos` | Make product photo sets and carousels |
+| `shoppable-photos` | Make product photos and four-photo carousels |
 | `ugc` | Write UGC scripts and pair them with images and video |
 | `voiceover` | Make voice-overs with the right voice and length |
 | `mini-dramas` | Plan, budget, make and export a mini drama episode |
@@ -281,4 +285,4 @@ No. SaleMate AI makes AI videos and ads and is not affiliated with Salesmate CRM
 - Privacy: [salemate.app/privacy-policy](https://salemate.app/privacy-policy/) · Terms: [salemate.app/terms-of-service](https://salemate.app/terms-of-service/)
 - TikTok: [@salemate.app](https://www.tiktok.com/@salemate.app) · Instagram: [@salemate.app](https://www.instagram.com/salemate.app)
 
-Plugin version **1.0.2**. Released under the [MIT License](LICENSE). The server itself is a hosted SaleMate service and its use is covered by the [SaleMate terms](https://salemate.app/terms-of-service/).
+Plugin version **1.0.3**. Released under the [MIT License](LICENSE). The server itself is a hosted SaleMate service and its use is covered by the [SaleMate terms](https://salemate.app/terms-of-service/).
