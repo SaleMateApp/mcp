@@ -11,6 +11,8 @@ Video: use `list_models` with `recommendation` to explain suitable options from 
 
 Vanta: use one coherent action with a clear camera move and ending. Once Vanta is selected, durations are integer 5-15 seconds, default five. Budget dialogue at about three words per second; do not cram a long script into a short clip.
 
+Rivo: integer durations of 2-10 seconds, default five, always 720p with sound. Its reference images guide the look of the video; do not promise that one becomes the first frame.
+
 For dialogue or cinematic goals, request `quality_focus` and the known `dialogue_language` through `list_models`. Use only the returned scoped observations; test settings, language and sample size matter. Do not turn ASR script recovery into a pronunciation or lip-sync guarantee, or turn a successful generation into a quality rating. A test using a faster script in a shorter clip cannot establish that the model is generally worse. Missing reviewed evidence remains unknown.
 
 Seedance 2.0: reference prompts use the registered `@image1` and `@video1` aliases in order; first/last-frame mode needs exactly two images. Wan 3.0: assign the required roles to video/audio references and use its measured quote. Veo 3.1 and Omni Flash: follow the catalog's required image count and provider-default output dimensions rather than promising a selectable resolution. HappyHorse and Nova use their own catalog requirements; do not reuse Vanta's duration or reference defaults.

@@ -12,7 +12,7 @@ Use `run_style`. Ask which style the user wants; do not choose a style or video 
 | `default` | `quality`: `lite`, `pro` or `pro-1.5`; one image |
 | `sparrow` | `video_model`: `seedance-1.5-pro` or `veo-3.1-fast`, plus `model_gender`; one image |
 | `fashion` | Native Nova workflow; one image |
-| `narrative` | UGC Products: `narrative_model` of `nova`, `spark` or `vanta`; 1–10 images |
+| `narrative` | UGC Products: `narrative_model` of `nova`, `spark`, `vanta` or `rivo`; 1–10 images |
 | `perfumes-beauty-ads` | One Perfumes and Beauty Ads product; exactly 1 or 3 distinct images; `full_access` only |
 
 1. Use `list_models` with `kind: "style"` and the current schema for supported durations/resolutions. `customized` mode must already be enabled in SaleMate; `preferences` is a read, not a settings write.
